@@ -1,0 +1,78 @@
+/* ===== FutNotícias — variáveis centralizadas (cores, tipografia, espaçamento) ===== */
+:root {
+  /* Paleta base (modo escuro = padrão) */
+  --bg: #0B1120;
+  --bg-2: #111827;
+  --card: #182235;
+  --card-2: #1E2B42;
+  --line: rgba(148, 163, 184, .16);
+  --line-strong: rgba(148, 163, 184, .32);
+  --text: #F8FAFC;
+  --muted: #94A3B8;
+  --green: #22C55E;
+  --green-hi: #00E676;
+  --accent: #00E676;           /* verde para TEXTO sobre fundo (ajustado no tema claro) */
+  --on-green: #03210E;         /* texto sobre fundo verde */
+  --red: #EF4444;
+  --yellow: #FACC15;
+  --blue: #38BDF8;
+  --teal: #2DD4BF;
+  --orange: #FB923C;
+  --logo-bg: #0B1120;
+
+  --overlay: rgba(2, 6, 14, .72);
+  --shadow: 0 8px 28px rgba(0, 0, 0, .32);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, .25);
+  --glow: 0 0 0 1px rgba(0, 230, 118, .35), 0 6px 22px rgba(0, 230, 118, .16);
+
+  /* Tipografia */
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-ui: 'Manrope', 'Inter', system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
+
+  /* Escala */
+  --fs-xs: .75rem;
+  --fs-sm: .8125rem;
+  --fs-md: .9375rem;
+  --fs-lg: 1.0625rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.625rem;
+  --fs-3xl: 2.25rem;
+  --fs-hero: clamp(2.1rem, 1.2rem + 3.6vw, 4rem);
+
+  /* Espaçamento e forma */
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem; --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --container: 1280px;
+  --header-h: 64px;
+  --leagues-h: 44px;
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: .22s;
+}
+
+[data-theme="light"] {
+  --bg: #EEF2F7;
+  --bg-2: #FFFFFF;
+  --card: #FFFFFF;
+  --card-2: #F4F7FB;
+  --line: rgba(15, 23, 42, .12);
+  --line-strong: rgba(15, 23, 42, .26);
+  --text: #0B1120;
+  --muted: #475569;
+  --green: #16A34A;
+  --green-hi: #0C9B4B;
+  --accent: #15803D;
+  --on-green: #FFFFFF;
+  --red: #DC2626;
+  --yellow: #CA8A04;
+  --blue: #0369A1;
+  --teal: #0F766E;
+  --orange: #C2410C;
+  --logo-bg: #FFFFFF;
+  --overlay: rgba(15, 23, 42, .55);
+  --shadow: 0 8px 24px rgba(15, 23, 42, .12);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, .1);
+  --glow: 0 0 0 1px rgba(21, 128, 61, .4), 0 6px 20px rgba(21, 128, 61, .14);
+}
